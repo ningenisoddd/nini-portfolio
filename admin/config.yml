@@ -1,6 +1,6 @@
 backend:
   name: github
-  repo: YOUR_USERNAME/YOUR_REPOSITORY
+  repo: ningenisoddd/nini-portfolio
   branch: main
 
 media_folder: "assets/uploads"
