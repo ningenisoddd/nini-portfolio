@@ -1,1 +1,23 @@
+backend:
+  name: github
+  repo: YOUR_USERNAME/YOUR_REPOSITORY
+  branch: main
 
+media_folder: "assets/uploads"
+public_folder: "/assets/uploads"
+
+collections:
+  - name: "projects"
+    label: "My Projects"
+    folder: "content/projects"
+    create: true
+    extension: "yml"
+    format: "yaml"
+    slug: "{{slug}}"
+    fields:
+      - {label: "Project Name", name: "title", widget: "string"}
+      - {label: "Category", name: "category", widget: "select", options: ["Graphic Design", "UI/UX Design", "Animation", "Other"]}
+      - {label: "Project Image", name: "image", widget: "image"}
+      - {label: "Description", name: "description", widget: "text"}
+      - {label: "Project Link", name: "project_link", widget: "string", required: false}
+      - {label: "Video Link", name: "video_link", widget: "string", required: false}
