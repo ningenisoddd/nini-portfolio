@@ -8,16 +8,28 @@ public_folder: "/assets/uploads"
 
 collections:
   - name: "projects"
-    label: "My Projects"
-    folder: "content/projects"
-    create: true
-    extension: "yml"
-    format: "yaml"
-    slug: "{{slug}}"
-    fields:
-      - {label: "Project Name", name: "title", widget: "string"}
-      - {label: "Category", name: "category", widget: "select", options: ["Graphic Design", "UI/UX Design", "Animation", "Other"]}
-      - {label: "Project Image", name: "image", widget: "image"}
-      - {label: "Description", name: "description", widget: "text"}
-      - {label: "Project Link", name: "project_link", widget: "string", required: false}
-      - {label: "Video Link", name: "video_link", widget: "string", required: false}
+    label: "Portfolio Projects"
+    files:
+      - name: "projects"
+        label: "My Projects"
+        file: "content/projects.yml"
+        format: "yaml"
+        fields:
+          - label: "Projects"
+            name: "projects"
+            widget: "list"
+            summary: "{{fields.title}}"
+            fields:
+              - {label: "Project Name", name: "title", widget: "string"}
+              - label: "Category"
+                name: "category"
+                widget: "select"
+                options:
+                  - Graphic Design
+                  - UI/UX Design
+                  - Animation
+                  - Other
+              - {label: "Project Image", name: "image", widget: "image"}
+              - {label: "Description", name: "description", widget: "text"}
+              - {label: "Project Link", name: "project_link", widget: "string", required: false}
+              - {label: "Video Link", name: "video_link", widget: "string", required: false}
