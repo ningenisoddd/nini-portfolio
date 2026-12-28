@@ -27,7 +27,6 @@ collections:
                 options:
                   - Graphic Design
                   - UI/UX Design
-                  - Animation
                   - Other
               - {label: "Project Image", name: "image", widget: "image"}
               - {label: "Description", name: "description", widget: "text"}
