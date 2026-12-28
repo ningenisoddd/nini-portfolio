@@ -1,6 +1,6 @@
 backend:
-  name: github
-  repo: ningenisoddd/nini-portfolio
+  name: turbo_github
+  turbo_site_id: a79f6d69-5c3b-44ed-830b-8ad8aba992a4
   branch: main
 
 media_folder: "assets/uploads"
