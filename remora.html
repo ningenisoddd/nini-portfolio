@@ -228,6 +228,146 @@
     grid-template-columns: 1fr;
   }
 }
+    .remora-process-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 45px;
+}
+
+.remora-process-card {
+  background: #f2eee6;
+  border: 1px solid #e5ded3;
+  border-radius: 20px;
+  padding: 30px;
+  min-height: 230px;
+}
+
+.remora-process-card span {
+  font-size: 13px;
+  letter-spacing: 2px;
+  color: #8b8175;
+}
+
+.remora-process-card h3 {
+  font-size: 20px;
+  margin: 35px 0 15px;
+}
+
+.remora-process-card p {
+  font-size: 14px;
+  line-height: 1.7;
+  color: #777168;
+}
+
+@media (max-width: 700px) {
+  .remora-process-grid {
+    grid-template-columns: 1fr;
+  }
+}
+    .remora-brand-showcase {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  margin-top: 45px;
+  align-items: stretch;
+}
+
+.remora-brand-logo {
+  background: #f2eee6;
+  border-radius: 24px;
+  min-height: 350px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+}
+
+.remora-brand-logo img {
+  width: 180px;
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.remora-brand-info {
+  background: #f2eee6;
+  border-radius: 24px;
+  padding: 35px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.remora-brand-info h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.remora-brand-info p {
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.remora-colours {
+  display: flex;
+  gap: 12px;
+  margin: 15px 0;
+}
+
+.remora-colours span {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  border: 1px solid #ddd5c9;
+}
+
+@media (max-width: 700px) {
+  .remora-brand-showcase {
+    grid-template-columns: 1fr;
+  }
+}
+    .remora-closing {
+  background: #f2eee6;
+  border-radius: 28px;
+  padding: 80px 10%;
+  text-align: center;
+  margin: 100px 0 40px;
+}
+
+.remora-closing h2 {
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  margin: 25px auto;
+  max-width: 750px;
+}
+
+.remora-closing p {
+  max-width: 600px;
+  margin: 0 auto 35px;
+  line-height: 1.8;
+  color: #777168;
+}
+
+.remora-closing h3 {
+  font-size: 22px;
+  margin-bottom: 35px;
+}
+
+.remora-back-link {
+  display: inline-block;
+  text-decoration: none;
+  color: #333;
+  border: 1px solid #333;
+  padding: 14px 25px;
+  border-radius: 30px;
+  transition: 0.3s;
+}
+
+.remora-back-link:hover {
+  background: #333;
+  color: white;
+}
   </style>
 </head>
 
@@ -381,3 +521,105 @@
   </div>
 
 </section>
+<section class="remora-section">
+
+  <span class="remora-label">04 / THE DESIGN PROCESS</span>
+
+  <h2>From idea to interface.</h2>
+
+  <p>
+    The design process focused on creating an experience
+    that feels approachable, intuitive and easy to navigate.
+    Every screen was designed to make finding a home and
+    connecting with potential housemates feel less complicated.
+  </p>
+
+  <div class="remora-process-grid">
+
+    <div class="remora-process-card">
+      <span>01</span>
+      <h3>Research & Understanding</h3>
+      <p>
+        Identifying the challenges people face when searching
+        for apartments and potential housemates.
+      </p>
+    </div>
+
+    <div class="remora-process-card">
+      <span>02</span>
+      <h3>Structure & User Flow</h3>
+      <p>
+        Organising the experience around apartment discovery,
+        roommate matching and user interaction.
+      </p>
+    </div>
+
+    <div class="remora-process-card">
+      <span>03</span>
+      <h3>Visual Design</h3>
+      <p>
+        Developing a consistent interface with clear layouts,
+        accessible navigation and a recognisable visual identity.
+      </p>
+    </div>
+
+  </div>
+
+</section>
+<section class="remora-section">
+
+  <span class="remora-label">05 / VISUAL IDENTITY</span>
+
+  <h2>A visual language built around belonging.</h2>
+
+  <p>
+    Remora's visual identity was developed to feel welcoming,
+    modern and approachable. The design balances simplicity
+    with personality to create a recognisable product experience.
+  </p>
+
+  <div class="remora-brand-showcase">
+
+    <div class="remora-brand-logo">
+      <img src="assets/uploads/Remora%20logo%202.png" alt="Remora brand logo">
+    </div>
+
+    <div class="remora-brand-info">
+      <div>
+        <h3>Colour palette</h3>
+        <p>A cohesive palette that gives the brand its personality.</p>
+      </div>
+
+      <div class="remora-colours">
+        <span style="background: #F2EEE6"></span>
+        <span style="background: #E8E1D5"></span>
+        <span style="background: #777168"></span>
+        <span style="background: #333333"></span>
+      </div>
+
+      <div>
+        <h3>Typography</h3>
+        <p>Clear, readable typography designed for an approachable interface.</p>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+\<section class="remora-closing">
+
+\<span class="remora-label">06 / THE TAKEAWAY\</span>
+
+&#x20; \<h2>Finding home should feel less complicated.\</h2>
+
+&#x20; \<p>
+&#x20;   Remora explores how thoughtful digital design can make
+&#x20;   shared housing more accessible by bringing apartment
+&#x20;   discovery and roommate matching into one experience.
+&#x20; \</p>
+
+&#x20; \<h3>Users search. Remora recommends.\</h3>
+
+&#x20; \<a href="index.html" class="remora-back-link">     ← Back to portfolio   \</a>
+
+\</section>
