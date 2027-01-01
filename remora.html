@@ -12,6 +12,32 @@
   object-fit: contain;
   margin-bottom: 25px;
 }
+  
+.remora-project-details {
+  display: flex;
+  justify-content: center;
+  gap: 55px;
+  flex-wrap: wrap;
+  margin-top: 55px;
+  text-align: left;
+}
+
+.remora-project-details div {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.remora-project-details small {
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  color: #777168;
+}
+
+.remora-project-details strong {
+  font-size: 14px;
+}
+
   <style>
     .remora-page {
       max-width: 1100px;
@@ -82,19 +108,44 @@
       <strong>REMORA</strong>
     </nav>
 
-    <section class="remora-hero">
-      <img 
-  src="assets/uploads/remora-logo.png" 
-  alt="Remora Logo"
-  class="remora-logo"
->
-      <span class="remora-label">UI/UX DESIGN CASE STUDY</span>
-      <h1>Meet Remora.</h1>
-      <p>
-        Finding a place to live is hard.
-        Finding someone to share it with shouldn't be.
-      </p>
-    </section>
+   
+<section class="remora-hero">
+
+  <img 
+    src="assets/uploads/remora-logo.png"
+    alt="Remora Logo"
+    class="remora-logo"
+  >
+
+  <span class="remora-label">UI/UX DESIGN · CASE STUDY</span>
+
+  <h1>Users search.<br>Remora recommends.</h1>
+
+  <p>
+    A shared-housing platform concept that helps people
+    discover apartments and find compatible housemates.
+    Because finding a place to live shouldn't be a gamble.
+  </p>
+
+  <div class="remora-project-details">
+    <div>
+      <small>PROJECT</small>
+      <strong>Remora</strong>
+    </div>
+
+    <div>
+      <small>DISCIPLINE</small>
+      <strong>UI/UX Design</strong>
+    </div>
+
+    <div>
+      <small>TYPE</small>
+      <strong>Personal Concept</strong>
+    </div>
+  </div>
+
+</section>
+
 
     <section class="remora-section">
       <span class="remora-label">01 / THE PROJECT</span>
