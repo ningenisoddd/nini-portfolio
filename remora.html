@@ -392,8 +392,13 @@
 
 @media (max-width: 700px) {
   .remora-screen-gallery {
-    grid-template-columns: 1fr;
-    gap: 30px;
+    grid-template-columns: repeat(5, minmax(140px, 1fr));
+    gap: 12px;
+    overflow-x: auto;
+  }
+
+  .remora-screen {
+    min-width: 0;
   }
 }
   </style>
@@ -637,10 +642,9 @@
       </div>
 
       <div class="remora-colours">
-        <span style="background: #F2EEE6"></span>
-        <span style="background: #E8E1D5"></span>
-        <span style="background: #777168"></span>
-        <span style="background: #333333"></span>
+        <span style="background: #164e52"></span>
+        <span style="background: #e8efeb"></span>
+        <span style="background: #ffffff"></span>
       </div>
 
       <div>
