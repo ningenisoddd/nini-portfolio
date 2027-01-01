@@ -290,3 +290,16 @@
 .lightbox-next {
   right: 30px;
 }
+@media (max-width: 700px) {
+  .graphic-showcase .slide {
+    width: 75vw;
+    max-width: 280px;
+    height: 320px;
+  }
+
+  .graphic-showcase .slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+}
