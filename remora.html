@@ -189,6 +189,45 @@
     grid-template-columns: 1fr;
   }
 }
+    .remora-solution-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+  margin-top: 45px;
+}
+
+.remora-solution-card {
+  background: #e8e1d5;
+  border-radius: 24px;
+  padding: 40px;
+  min-height: 250px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.remora-solution-card span {
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: #777168;
+}
+
+.remora-solution-card h3 {
+  font-size: 28px;
+  margin: 35px 0 15px;
+}
+
+.remora-solution-card p {
+  font-size: 15px;
+  line-height: 1.8;
+  color: #655f56;
+}
+
+@media (max-width: 700px) {
+  .remora-solution-grid {
+    grid-template-columns: 1fr;
+  }
+}
   </style>
 </head>
 
@@ -308,16 +347,37 @@
 </section>
 
     <section class="remora-section">
-      <span class="remora-label">03 / THE SOLUTION</span>
-      <h2>Users search. Remora recommends.</h2>
+
+  <span class="remora-label">03 / THE SOLUTION</span>
+
+  <h2>One platform. Two ways to find home.</h2>
+
+  <p>
+    Remora combines apartment discovery and roommate matching
+    into one experience, giving users more control over how
+    they find and share their next home.
+  </p>
+
+  <div class="remora-solution-grid">
+
+    <div class="remora-solution-card">
+      <span>01 / DISCOVER</span>
+      <h3>Find your next apartment.</h3>
       <p>
-        Remora brings apartment discovery and roommate matching
-        together in one platform, helping users explore housing
-        options and connect with potential housemates.
+        Explore available apartments and discover shared
+        housing opportunities that suit your needs.
       </p>
-    </section>
+    </div>
 
-  </main>
+    <div class="remora-solution-card">
+      <span>02 / CONNECT</span>
+      <h3>Find your kind of roommate.</h3>
+      <p>
+        Discover potential housemates based on compatibility,
+        preferences and shared living expectations.
+      </p>
+    </div>
 
-</body>
-</html>
+  </div>
+
+</section>
