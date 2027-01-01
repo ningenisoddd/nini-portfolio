@@ -54,17 +54,21 @@
     <button class="next" aria-label="Next design">→</button>
   </div>
 
-  <div class="track" id="track">
-    <div class="slide">
-      <img src="assets/uploads/design-1.jpg" alt="Graphic design project 1">
-    </div>
-    <div class="slide">
-      <img src="assets/uploads/design-2.jpg" alt="Graphic design project 2">
-    </div>
-    <div class="slide">
-      <img src="assets/uploads/design-3.jpg" alt="Graphic design project 3">
-    </div>
+ <div class="track" id="track">
+
+  <div class="slide" data-project="lagos">
+    <img src="assets/uploads/design-1.jpg" alt="Graphic design project 1">
   </div>
+
+  <div class="slide" data-project="remora">
+    <img src="assets/uploads/design-2.jpg" alt="Graphic design project 2">
+  </div>
+
+  <div class="slide" data-project="game">
+    <img src="assets/uploads/design-3.jpg" alt="Graphic design project 3">
+  </div>
+
+</div>
 
   <div class="slide-caption">
     <span id="slideName">Graphic design collection</span>
@@ -102,4 +106,20 @@
 
 <footer><span>NINI © 2026</span><span>BUILT WITH CURIOSITY & A LITTLE CHAOS</span><a href="#home">BACK TO TOP ↑</a></footer></section></main>
 <div class="toast" id="toast"></div><script src="https://cdn.jsdelivr.net/npm/js-yaml@4.1.0/dist/js-yaml.min.js"></script>
-<script src="script.js"></script></body></html>
+<script src="script.js"></script>
+<!-- Graphic Design Lightbox -->
+<div class="design-lightbox" id="designLightbox">
+
+  <button class="lightbox-close" id="lightboxClose">&times;</button>
+
+  <button class="lightbox-prev" id="lightboxPrev">←</button>
+
+  <div class="lightbox-content">
+    <img id="lightboxImage" src="" alt="Expanded graphic design project">
+    <p id="lightboxCaption"></p>
+  </div>
+
+  <button class="lightbox-next" id="lightboxNext">→</button>
+
+</div>
+</body></html>
