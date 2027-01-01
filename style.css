@@ -165,3 +165,19 @@
   display: block;
   border-radius: inherit;
 }
+
+
+/* Homepage collage image fixes */
+.collage-card {
+  overflow: hidden;
+  padding: 8px;
+}
+
+.collage-card img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: contain !important;
+  object-position: center !important;
+  display: block;
+  border-radius: 4px;
+}
