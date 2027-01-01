@@ -201,3 +201,27 @@
   height: 100%;
   object-fit: contain !important;
 }
+.remora-font-sample {
+  padding: 20px 0;
+  border-bottom: 1px solid rgba(22, 78, 82, 0.2);
+}
+
+.remora-font-sample span {
+  font-family: 'Inter', sans-serif;
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #164e52;
+}
+
+.remora-font-sample h2 {
+  font-size: 42px;
+  margin: 15px 0 8px;
+  color: #164e52;
+}
+
+.remora-font-sample p {
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  color: #164e52;
+  margin: 0;
+}
