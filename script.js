@@ -76,11 +76,11 @@ const track = document.getElementById('track');
 if (track) {
   const slides = [...document.querySelectorAll('.slide')];
 
-  const names = [
-    'Poster study — Make some noise',
-    'Brand study — Good things grow',
-    'Layout study — Play with type'
-  ];
+ const names = [
+  'Lagos Block Party',
+  'Remora Brand Identity',
+  'The Drinking Game'
+];
 
   function update() {
     const center = track.scrollLeft + track.clientWidth / 2;
