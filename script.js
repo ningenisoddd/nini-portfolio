@@ -146,3 +146,24 @@ if (matchMedia('(pointer:fine)').matches) {
     glow.style.top = event.clientY + 'px';
   }, {passive: true});
 }
+// Load homepage collage images from CMS
+fetch('/content/homepage.yml')
+  .then(response => response.text())
+  .then(yamlText => {
+    const images = jsyaml.load(yamlText);
+
+    const collageImages = {
+      collageLagos: images.lagos_block,
+      collageRemora: images.remora,
+      collageGame: images.drinking_game
+    };
+
+    Object.entries(collageImages).forEach(([id, src]) => {
+      const img = document.getElementById(id);
+
+      if (img && src) {
+        img.src = src;
+      }
+    });
+  })
+  .catch(error => console.error('Could not load collage images:', error));
