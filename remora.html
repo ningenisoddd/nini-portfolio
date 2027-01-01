@@ -368,6 +368,34 @@
   background: #333;
   color: white;
 }
+    .remora-screen-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 35px;
+  align-items: center;
+  margin: 90px 0 120px;
+}
+
+.remora-mockup {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.remora-mockup img {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  display: block;
+  object-fit: contain;
+}
+
+@media (max-width: 700px) {
+  .remora-screen-gallery {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+}
   </style>
 </head>
 
@@ -429,6 +457,20 @@
       </p>
     </section>
     <section class="remora-screen-gallery">
+
+  <div class="remora-mockup">
+    <img src="assets/uploads/remora-mockup-1.png" alt="Remora phone mockup 1">
+  </div>
+
+  <div class="remora-mockup">
+    <img src="assets/uploads/remora-mockup-2.png" alt="Remora phone mockup 2">
+  </div>
+
+  <div class="remora-mockup">
+    <img src="assets/uploads/remora-mockup-3.png" alt="Remora phone mockup 3">
+  </div>
+
+</section>
 
   <div class="remora-screen">
     <img src="assets/uploads/remora-screen-1.png" alt="Remora app screen 1">
