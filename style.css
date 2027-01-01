@@ -134,16 +134,21 @@
 }
 
 .slide {
-  flex: 0 0 75%;
-  scroll-snap-align: center;
+  width: fit-content;
+  height: 420px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  overflow: hidden;
 }
 
 .slide img {
-  width: 100%;
-  height: 380px;
+  width: auto;
+  height: 100%;
+  max-width: 100%;
   object-fit: contain;
   display: block;
-  background: var(--paper);
 }
 
 .slide-caption {
