@@ -150,10 +150,12 @@ if ('IntersectionObserver' in window) {
 if (matchMedia('(pointer:fine)').matches) {
   const glow = document.querySelector('.cursor-glow');
 
-  window.addEventListener('pointermove', event => {
-    glow.style.left = event.clientX + 'px';
-    glow.style.top = event.clientY + 'px';
-  }, {passive: true});
+  if (glow) {
+    window.addEventListener('pointermove', event => {
+      glow.style.left = event.clientX + 'px';
+      glow.style.top = event.clientY + 'px';
+    }, {passive: true});
+  }
 }
 // Load homepage collage images from CMS
 fetch('/content/homepage.yml')
