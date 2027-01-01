@@ -111,14 +111,21 @@ if (track) {
   update();
 }
 
-document.querySelector('.menu').addEventListener('click', () => {
-  document.querySelector('header').classList.toggle('navopen');
-});
+// Navigation menu
+const menu = document.querySelector('.menu');
+const header = document.querySelector('header');
 
-document.querySelectorAll('nav a').forEach(a => {
-  a.addEventListener('click', () =>
-    document.querySelector('header').classList.remove('navopen'));
-});
+if (menu && header) {
+  menu.addEventListener('click', () => {
+    header.classList.toggle('navopen');
+  });
+
+  document.querySelectorAll('nav a').forEach(a => {
+    a.addEventListener('click', () => {
+      header.classList.remove('navopen');
+    });
+  });
+}
 
 if ('IntersectionObserver' in window) {
   const observer = new IntersectionObserver(entries => {
