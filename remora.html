@@ -111,6 +111,34 @@
 .remora-project-details strong {
   font-size: 14px;
 }
+    .remora-screen-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin: 60px 0 100px;
+  align-items: center;
+}
+
+.remora-screen {
+  background: #f2eee6;
+  border-radius: 20px;
+  padding: 12px;
+  overflow: hidden;
+}
+
+.remora-screen img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: contain;
+  border-radius: 12px;
+}
+
+@media (max-width: 700px) {
+  .remora-screen-gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
   </style>
 </head>
 
@@ -157,6 +185,29 @@
       <small>TYPE</small>
       <strong>Personal Concept</strong>
     </div>
+  </div>
+
+</section>
+    <section class="remora-screen-gallery">
+
+  <div class="remora-screen">
+    <img src="assets/uploads/remora-screen-1.png" alt="Remora app screen 1">
+  </div>
+
+  <div class="remora-screen">
+    <img src="assets/uploads/remora-screen-2.png" alt="Remora app screen 2">
+  </div>
+
+  <div class="remora-screen">
+    <img src="assets/uploads/remora-screen-3.png" alt="Remora app screen 3">
+  </div>
+
+  <div class="remora-screen">
+    <img src="assets/uploads/remora-screen-4.png" alt="Remora app screen 4">
+  </div>
+
+  <div class="remora-screen">
+    <img src="assets/uploads/remora-screen-5.png" alt="Remora app screen 5">
   </div>
 
 </section>
