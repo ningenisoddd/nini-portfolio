@@ -33,3 +33,23 @@ collections:
               - {label: "Description", name: "description", widget: "text"}
               - {label: "Project Link", name: "project_link", widget: "string", required: false}
               - {label: "Video Link", name: "video_link", widget: "string", required: false}
+
+
+
+  - name: "homepage"
+    label: "Homepage Collage"
+    files:
+      - name: "collage"
+        label: "Homepage Images"
+        file: "content/homepage.yml"
+        format: "yaml"
+        fields:
+          - label: "Lagos Block Party Image"
+            name: "lagos_block"
+            widget: "image"
+          - label: "Remora App Image"
+            name: "remora"
+            widget: "image"
+          - label: "Drinking Game Image"
+            name: "drinking_game"
+            widget: "image"
