@@ -1,7 +1,9 @@
 // Load projects from Decap CMS
 async function loadProjects() {
   const container = document.getElementById('dynamicProjects');
-
+  
+  if (!container) return;
+  
   try {
     const response = await fetch('/content/projects.yml');
 
