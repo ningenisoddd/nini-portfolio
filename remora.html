@@ -153,6 +153,42 @@
   width: 100%;
   clear: both;
 }
+    .remora-problem-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 45px;
+}
+
+.remora-problem-card {
+  background: #f2eee6;
+  padding: 30px;
+  border-radius: 20px;
+  min-height: 200px;
+}
+
+.remora-problem-card span {
+  font-size: 13px;
+  letter-spacing: 2px;
+  color: #8b8175;
+}
+
+.remora-problem-card h3 {
+  font-size: 21px;
+  margin: 30px 0 12px;
+}
+
+.remora-problem-card p {
+  font-size: 14px;
+  line-height: 1.7;
+  color: #777168;
+}
+
+@media (max-width: 700px) {
+  .remora-problem-grid {
+    grid-template-columns: 1fr;
+  }
+}
   </style>
 </head>
 
@@ -237,16 +273,39 @@
   
     </section>
 
-    <section class="remora-section">
-      <span class="remora-label">02 / THE PROBLEM</span>
-      <h2>Finding a roommate shouldn't be a gamble.</h2>
-      <p>
-        Finding affordable accommodation can be challenging.
-        Sharing an apartment can make housing more accessible,
-        but finding the right person to share with introduces
-        another layer of uncertainty.
-      </p>
-    </section>
+   <section class="remora-section">
+  <span class="remora-label">02 / THE PROBLEM</span>
+
+  <h2>Finding a roommate shouldn't be a gamble.</h2>
+
+  <p>
+    Finding affordable accommodation can be challenging.
+    Sharing an apartment makes housing more accessible,
+    but finding the right person to share it with is another challenge.
+  </p>
+
+  <div class="remora-problem-grid">
+
+    <div class="remora-problem-card">
+      <span>01</span>
+      <h3>Housing costs</h3>
+      <p>Rent and living expenses can make finding accommodation difficult.</p>
+    </div>
+
+    <div class="remora-problem-card">
+      <span>02</span>
+      <h3>Roommate uncertainty</h3>
+      <p>Finding someone compatible to share your living space with isn't easy.</p>
+    </div>
+
+    <div class="remora-problem-card">
+      <span>03</span>
+      <h3>Scattered options</h3>
+      <p>Apartment hunting and finding potential housemates often happen separately.</p>
+    </div>
+
+  </div>
+</section>
 
     <section class="remora-section">
       <span class="remora-label">03 / THE SOLUTION</span>
