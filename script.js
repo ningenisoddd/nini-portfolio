@@ -180,7 +180,7 @@ fetch('/content/homepage.yml')
   .catch(error => console.error('Could not load collage images:', error));
 // Graphic Design Lightbox
 
-document.addEventListener("DOMContentLoaded", () => {
+function initLightbox() {
 
   const lightbox = document.getElementById("designLightbox");
   const slides = document.querySelectorAll(".graphic-showcase .slide");
@@ -258,4 +258,10 @@ document.addEventListener("DOMContentLoaded", () => {
     if (event.key === "ArrowLeft") displayImage(currentIndex - 1);
   });
 
-});
+}
+
+if (document.readyState === "loading") {
+  document.addEventListener("DOMContentLoaded", initLightbox);
+} else {
+  initLightbox();
+}
