@@ -167,3 +167,67 @@ fetch('/content/homepage.yml')
     });
   })
   .catch(error => console.error('Could not load collage images:', error));
+// Graphic Design Lightbox
+
+const designSlides = document.querySelectorAll(".graphic-showcase .slide");
+const lightbox = document.getElementById("designLightbox");
+const lightboxImage = document.getElementById("lightboxImage");
+const lightboxCaption = document.getElementById("lightboxCaption");
+const closeLightbox = document.getElementById("lightboxClose");
+const prevLightbox = document.getElementById("lightboxPrev");
+const nextLightbox = document.getElementById("lightboxNext");
+
+let currentDesign = 0;
+
+function showDesign(index) {
+  currentDesign = (index + designSlides.length) % designSlides.length;
+
+  const image = designSlides[currentDesign].querySelector("img");
+
+  lightboxImage.src = image.src;
+  lightboxCaption.textContent = image.alt;
+
+  lightbox.classList.add("active");
+}
+
+designSlides.forEach((slide, index) => {
+  slide.style.cursor = "pointer";
+
+  slide.addEventListener("click", () => {
+    showDesign(index);
+  });
+});
+
+closeLightbox.addEventListener("click", () => {
+  lightbox.classList.remove("active");
+});
+
+prevLightbox.addEventListener("click", () => {
+  showDesign(currentDesign - 1);
+});
+
+nextLightbox.addEventListener("click", () => {
+  showDesign(currentDesign + 1);
+});
+
+lightbox.addEventListener("click", (event) => {
+  if (event.target === lightbox) {
+    lightbox.classList.remove("active");
+  }
+});
+
+document.addEventListener("keydown", (event) => {
+  if (!lightbox.classList.contains("active")) return;
+
+  if (event.key === "Escape") {
+    lightbox.classList.remove("active");
+  }
+
+  if (event.key === "ArrowRight") {
+    showDesign(currentDesign + 1);
+  }
+
+  if (event.key === "ArrowLeft") {
+    showDesign(currentDesign - 1);
+  }
+});
