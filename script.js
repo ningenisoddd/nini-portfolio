@@ -169,91 +169,85 @@ fetch('/content/homepage.yml')
   .catch(error => console.error('Could not load collage images:', error));
 // Graphic Design Lightbox
 
-const projectGalleries = {
-  lagos: [
-    "assets/uploads/lagos-block-party-1.png",
-    "assets/uploads/lagos-block-party-2.png",
-    "assets/uploads/lagos-block-party-3.png",
-    "assets/uploads/lagos-block-party-4.png",
-    "assets/uploads/lagos-block-party-5.png"
-  ],
-
-  remora: [
-    "assets/uploads/remora-brand-1.png",
-    "assets/uploads/remora-brand-2.png",
-    "assets/uploads/remora-brand-3.png"
-  ],
-
-  game: [
-    "assets/uploads/drinking-game-1.png",
-    "assets/uploads/drinking-game-2.png",
-    "assets/uploads/drinking-game-3.png"
-  ]
-};
-
-const designSlides = document.querySelectorAll(".graphic-showcase .slide");
 const lightbox = document.getElementById("designLightbox");
-const lightboxImage = document.getElementById("lightboxImage");
-const lightboxCaption = document.getElementById("lightboxCaption");
 
-let currentGallery = [];
-let currentImage = 0;
+if (lightbox) {
 
-function showGalleryImage(index) {
-  currentImage = (index + currentGallery.length) % currentGallery.length;
+  const designSlides = document.querySelectorAll(".graphic-showcase .slide");
+  const lightboxImage = document.getElementById("lightboxImage");
+  const lightboxCaption = document.getElementById("lightboxCaption");
+  const closeButton = document.getElementById("lightboxClose");
+  const prevButton = document.getElementById("lightboxPrev");
+  const nextButton = document.getElementById("lightboxNext");
 
-  lightboxImage.src = currentGallery[currentImage];
+  const projectGalleries = {
+    lagos: [
+      "assets/uploads/lagos-block-party-1.png",
+      "assets/uploads/lagos-block-party-2.png",
+      "assets/uploads/lagos-block-party-3.png",
+      "assets/uploads/lagos-block-party-4.png",
+      "assets/uploads/lagos-block-party-5.png"
+    ],
 
-  lightboxCaption.textContent =
-    `${currentImage + 1} / ${currentGallery.length}`;
-  
-  lightbox.classList.add("active");
-}
+    remora: [
+      "assets/uploads/remora-brand-1.png",
+      "assets/uploads/remora-brand-2.png",
+      "assets/uploads/remora-brand-3.png"
+    ],
 
-designSlides.forEach(slide => {
-  slide.style.cursor = "pointer";
+    game: [
+      "assets/uploads/drinking-game-1.png",
+      "assets/uploads/drinking-game-2.png",
+      "assets/uploads/drinking-game-3.png"
+    ]
+  };
 
-  slide.addEventListener("click", () => {
-    const project = slide.dataset.project;
+  let currentGallery = [];
+  let currentImage = 0;
 
-    currentGallery = projectGalleries[project];
+  function showGalleryImage(index) {
+    currentImage = (index + currentGallery.length) % currentGallery.length;
 
-    if (currentGallery) {
-      showGalleryImage(0);
+    lightboxImage.src = currentGallery[currentImage];
+    lightboxCaption.textContent =
+      `${currentImage + 1} / ${currentGallery.length}`;
+
+    lightbox.classList.add("active");
+  }
+
+  designSlides.forEach(slide => {
+    slide.style.cursor = "pointer";
+
+    slide.addEventListener("click", () => {
+      currentGallery = projectGalleries[slide.dataset.project];
+
+      if (currentGallery) showGalleryImage(0);
+    });
+  });
+
+  closeButton.addEventListener("click", () => {
+    lightbox.classList.remove("active");
+  });
+
+  prevButton.addEventListener("click", () => {
+    showGalleryImage(currentImage - 1);
+  });
+
+  nextButton.addEventListener("click", () => {
+    showGalleryImage(currentImage + 1);
+  });
+
+  lightbox.addEventListener("click", event => {
+    if (event.target === lightbox) {
+      lightbox.classList.remove("active");
     }
   });
-});
 
-document.getElementById("lightboxClose").addEventListener("click", () => {
-  lightbox.classList.remove("active");
-});
+  document.addEventListener("keydown", event => {
+    if (!lightbox.classList.contains("active")) return;
 
-document.getElementById("lightboxPrev").addEventListener("click", () => {
-  showGalleryImage(currentImage - 1);
-});
-
-document.getElementById("lightboxNext").addEventListener("click", () => {
-  showGalleryImage(currentImage + 1);
-});
-
-lightbox.addEventListener("click", event => {
-  if (event.target === lightbox) {
-    lightbox.classList.remove("active");
-  }
-});
-
-document.addEventListener("keydown", event => {
-  if (!lightbox.classList.contains("active")) return;
-
-  if (event.key === "Escape") {
-    lightbox.classList.remove("active");
-  }
-
-  if (event.key === "ArrowRight") {
-    showGalleryImage(currentImage + 1);
-  }
-
-  if (event.key === "ArrowLeft") {
-    showGalleryImage(currentImage - 1);
-  }
-});
+    if (event.key === "Escape") lightbox.classList.remove("active");
+    if (event.key === "ArrowRight") showGalleryImage(currentImage + 1);
+    if (event.key === "ArrowLeft") showGalleryImage(currentImage - 1);
+  });
+}
